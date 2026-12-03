@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Yahya Gaber Edriss | Landscape & Urban Design</title>
-<meta name="description" content="Yahya Gaber Edriss is a landscape architect and urban designer in Cairo with 7+ years of residential, hospitality and master-planning work in Egypt and Saudi Arabia.">
+<meta name="description" content="Yahya Gaber Edriss is a senior landscape architect, urban designer and LEED Green Associate in Cairo with 7+ years of master-planning and landscape work in Egypt and Saudi Arabia.">
 <meta name="author" content="Yahya Gaber Edriss">
 <meta name="theme-color" content="#2d5a27">
 <link rel="canonical" href="https://yahyagaber110-netizen.github.io/Portfolio/">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Yahya Gaber Edriss">
 <meta property="og:title" content="Yahya Gaber Edriss | Landscape &amp; Urban Design">
-<meta property="og:description" content="Yahya Gaber Edriss is a landscape architect and urban designer in Cairo with 7+ years of residential, hospitality and master-planning work in Egypt and Saudi Arabia.">
+<meta property="og:description" content="Yahya Gaber Edriss is a senior landscape architect, urban designer and LEED Green Associate in Cairo with 7+ years of master-planning and landscape work in Egypt and Saudi Arabia.">
 <meta property="og:url" content="https://yahyagaber110-netizen.github.io/Portfolio/">
 <meta property="og:image" content="https://yahyagaber110-netizen.github.io/Portfolio/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -22,9 +22,9 @@
 <meta property="og:image:alt" content="Yahya Gaber Edriss, landscape architect: hand-drawn landscape section from coast to wadi">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Yahya Gaber Edriss | Landscape &amp; Urban Design">
-<meta name="twitter:description" content="Yahya Gaber Edriss is a landscape architect and urban designer in Cairo with 7+ years of residential, hospitality and master-planning work in Egypt and Saudi Arabia.">
+<meta name="twitter:description" content="Yahya Gaber Edriss is a senior landscape architect, urban designer and LEED Green Associate in Cairo with 7+ years of master-planning and landscape work in Egypt and Saudi Arabia.">
 <meta name="twitter:image" content="https://yahyagaber110-netizen.github.io/Portfolio/assets/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Yahya Gaber Edriss","jobTitle":"Landscape Architect","address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"alumniOf":"Cairo University","url":"https://yahyagaber110-netizen.github.io/Portfolio/","sameAs":["https://www.linkedin.com/in/y7ya5/"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Yahya Gaber Edriss","jobTitle":"Senior Landscape Architect","address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"alumniOf":"Cairo University","url":"https://yahyagaber110-netizen.github.io/Portfolio/","sameAs":["https://www.linkedin.com/in/y7ya5/"]}</script>
 <base href="./">
 <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@300;400;600&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
 <style>
@@ -120,6 +120,16 @@
 
   .hero-bio { font-size: 1.05rem; line-height: 1.9; color: var(--earth-dark); max-width: 420px; opacity: 0; animation: fadeUp 0.9s ease 0.8s forwards; }
 
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 2.2rem; opacity: 0; animation: fadeUp 0.9s ease 1s forwards; }
+  .btn-dl { display: inline-flex; align-items: center; gap: 0.7rem; font-family: 'DM Mono', monospace; font-size: 0.66rem; letter-spacing: 0.18em; text-transform: uppercase; text-decoration: none; padding: 0.95rem 1.6rem; border: 1px solid var(--sage); color: var(--cream); background: var(--sage); transition: background 0.3s, color 0.3s, gap 0.3s; }
+  .btn-dl:hover { background: var(--sage-light); gap: 1rem; }
+  .btn-dl.ghost { background: transparent; color: var(--sage); }
+  .btn-dl.ghost:hover { background: var(--sage); color: var(--cream); }
+  .contact-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: center; }
+  .contact-actions .contact-cta { margin-top: 0; }
+  .contact-cta.alt { background: transparent; color: var(--cream); border: 1px solid rgba(255,255,255,0.45); }
+  .contact-cta.alt:hover { background: rgba(255,255,255,0.12); }
+  .contact-call .contact-value::after { content: '  · Call ↗'; font-family: 'DM Mono', monospace; font-style: normal; font-size: 0.62rem; letter-spacing: 0.18em; text-transform: uppercase; opacity: 0.7; }
   .hero-scroll { position: absolute; bottom: 3rem; left: 4rem; font-family: 'DM Mono', monospace; font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sage); display: flex; align-items: center; gap: 1rem; opacity: 0; animation: fadeUp 1s ease 1.2s forwards; }
   .hero-scroll::before { content: ''; width: 40px; height: 1px; background: var(--sage); display: block; }
 
@@ -408,6 +418,7 @@
     .hero-name,
     .hero-title,
     .hero-bio,
+    .hero-actions,
     .hero-scroll,
     .stats-strip {
       animation-duration: 0.45s !important;
@@ -637,15 +648,19 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-left">
-    <div class="hero-label">Landscape Architect · Urban Designer · Cairo, EG</div>
+    <div class="hero-label">Senior Landscape Architect · Urban Designer · LEED GA</div>
     <h1 class="hero-name">Yahya<br><em>Gaber Edriss</em></h1>
     <p class="hero-title">Where nature, cities & culture converge</p>
     <p class="hero-bio">
-      A landscape architect and academic researcher with 7+ years delivering complex projects
-      across Egypt and Saudi Arabia — from master planning and construction packages
-      to GIS-based urban research. Currently an MSc Candidate at Cairo University
-      on the vitality of socio-cultural hubs.
+      A senior landscape architect and urban designer with 7+ years delivering master plans,
+      landscape packages and public realm across Egypt and Saudi Arabia — on the consultant side
+      for developers such as ORA, Somabay and Mountain View. LEED Green Associate and MSc
+      Candidate in Urban Design at Cairo University.
     </p>
+    <div class="hero-actions">
+      <a class="btn-dl" href="./assets/Yahya_Gaber_CV.pdf" download>Download CV ↓</a>
+      <a class="btn-dl ghost" href="./assets/Yahya_Gaber_Portfolio.pdf" download>Portfolio PDF ↓</a>
+    </div>
     <div class="hero-scroll">Scroll to explore</div>
   </div>
 
@@ -700,10 +715,17 @@
     <div class="section-tag reveal">Profile</div>
     <h2 class="section-title reveal">Yahya<br><em>Gaber Edriss</em></h2>
     <div class="reveal">
-      <p>Landscape architect and urban designer with 7+ years of experience across Egypt and Saudi Arabia. Expert in full-package delivery — from concept and PS presentations through construction documentation, material selection, and on-site supervision.</p>
-      <p>Skilled in AutoCAD, ArcMap GIS, Adobe InDesign, Illustrator, Photoshop, SketchUp, Lumion, and Presentation software. Currently completing a Master's in Urban Design at Cairo University.</p>
+      <p>Senior Landscape Architect at Schaduf and LEED Green Associate, with 7+ years of experience across Egypt and Saudi Arabia — 30+ landscape packages, 500+ acres of development and GIS datasets for 100+ urban blocks. Expert in full-package delivery — from concept and PS presentations through construction documentation, material selection, and on-site supervision.</p>
+      <p>Skilled in AutoCAD, ArcMap GIS, Adobe InDesign, Illustrator, Photoshop, SketchUp, Lumion and MS Office. Currently completing a Master's in Urban Design at Cairo University.</p>
     </div>
     <div class="edu-list reveal">
+      <div class="edu-item">
+        <div class="edu-year">2026</div>
+        <div>
+          <div class="edu-title">LEED Green Associate</div>
+          <div class="edu-sub">U.S. Green Building Council · GBCI</div>
+        </div>
+      </div>
       <div class="edu-item">
         <div class="edu-year">In progress</div>
         <div>
@@ -758,7 +780,7 @@
       <div class="skill-group-label">Languages</div>
       <div class="skill-pills">
         <span class="pill">Arabic — Native</span>
-        <span class="pill">English — Very Good</span>
+        <span class="pill">English — Professional</span>
       </div>
     </div>
   </div>
@@ -805,16 +827,32 @@
   <div class="exp-list">
     <div class="exp-item reveal">
       <div class="exp-date">
-        <div class="exp-period">Mar 2023 – Present</div>
+        <div class="exp-period">Sep 2024 – Present</div>
         <div class="exp-company">Schaduf Landscape</div>
         <img class="company-logo" src="./assets/schaduf_logo.png" alt="Schaduf Landscape Architects logo">
       </div>
       <div>
-        <div class="exp-role">Urban & Landscape Architect</div>
-        <div class="exp-desc">Landscape consultancy for developers including ORA, Somabay and Mountain View, on residential and hospitality projects in Egypt and Saudi Arabia — from master planning and concept through grading, hardscape, lighting, signage, details, tender documents and construction documentation.</div>
+        <div class="exp-role">Senior Landscape Architect</div>
+        <div class="exp-desc">Landscape consultant on developments for ORA, Somabay and Mountain View. Leads design teams and coordinates with client teams, consultants and stakeholders; delivers master plans, landscape packages and public realm for large-scale residential, mixed-use and hospitality projects; reviews technical drawings and supports on-site execution.</div>
         <div class="exp-tags">
           <span class="exp-tag">Hayat by Mountain View · Riyadh, KSA</span>
-          <span class="exp-tag">ORA ZED East — C07, C10, C01, C02, Main Trunk</span>
+          <span class="exp-tag">ORA Solana East &amp; West</span>
+          <span class="exp-tag">ORA ZED East</span>
+          <span class="exp-tag">Somabay · Blanca &amp; Mazeej Hotel</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="exp-item reveal">
+      <div class="exp-date">
+        <div class="exp-period">Mar 2023 – Sep 2024</div>
+        <div class="exp-company">Schaduf Landscape</div>
+      </div>
+      <div>
+        <div class="exp-role">Landscape Architect</div>
+        <div class="exp-desc">Full landscape design packages and construction documents — grading, hardscape, lighting, signage and details — with material specifications, vendor lists and coordination with consultants and contractors.</div>
+        <div class="exp-tags">
+          <span class="exp-tag">ORA ZED East — Clusters C01–C10, Main Trunk</span>
           <span class="exp-tag">Al-Borouj Parcel 2.4</span>
           <span class="exp-tag">Silver Sand</span>
         </div>
@@ -829,10 +867,11 @@
       </div>
       <div>
         <div class="exp-role">Urban & Landscape Designer</div>
-        <div class="exp-desc">Moodboard, concept design, and design development through tender and construction documents. Projects include social housing phases and the New Suez Gate city master layout.</div>
+        <div class="exp-desc">Led concept and schematic design through tender and construction documents, coordinated with governmental authorities, and prepared client presentations and technical reports.</div>
         <div class="exp-tags">
-          <span class="exp-tag">Capital Gardens Social Housing</span>
-          <span class="exp-tag">New Suez Gate City</span>
+          <span class="exp-tag">Capital Gardens Social Housing · Phases 01–02 · 10,000+ residents</span>
+          <span class="exp-tag">New Suez City Investment Gate</span>
+          <span class="exp-tag">Security Forces Medical Centers · Riyadh &amp; Jeddah</span>
         </div>
       </div>
     </div>
@@ -840,12 +879,12 @@
     <div class="exp-item reveal">
       <div class="exp-date">
         <div class="exp-period">Apr 2021 – Mar 2022</div>
-        <div class="exp-company">Nama'a Consultants</div>
+        <div class="exp-company">Namaa Engineering Consultations</div>
         <img class="company-logo" src="./assets/namaa_logo.png" alt="Nama'a Consultants logo">
       </div>
       <div>
         <div class="exp-role">Urban Planning Engineer</div>
-        <div class="exp-desc">Studied and analysed current facade and panel systems in Riyadh, developing contemporary proposals under Vision 2030 urban streetscape framework.</div>
+        <div class="exp-desc">Analysed existing urban conditions and façade character in Riyadh and developed design guidelines for current and future façade and panel systems under Saudi Vision 2030.</div>
         <div class="exp-tags">
           <span class="exp-tag">Riyadh Panels & Facades · Saudi 2030</span>
         </div>
@@ -860,10 +899,11 @@
       </div>
       <div>
         <div class="exp-role">Technical Office Engineer</div>
-        <div class="exp-desc">Supervised construction and finishes on landmark projects including the Nile waterfront promenade Mamsha Ahl-Masr and infrastructure projects in Greater Cairo.</div>
+        <div class="exp-desc">Produced architectural and civil drawings and supervised landscape and hardscape implementation on major public projects, including the Mamsha Ahl-Masr Nile promenade, Cairo bridges, and housing in Dahshour and Mansoura.</div>
         <div class="exp-tags">
           <span class="exp-tag">Mamsha Ahl-Masr · Nile Promenade</span>
           <span class="exp-tag">Cairo Bridges</span>
+          <span class="exp-tag">Dahshour &amp; Mansoura Housing</span>
         </div>
       </div>
     </div>
@@ -887,16 +927,33 @@
     <div class="exp-item reveal">
       <div class="exp-date">
         <div class="exp-period">Nov 2015 – Sep 2016</div>
-        <div class="exp-company">El-Masry Engineering</div>
+        <div class="exp-company">El Masry for Engineering Consulting</div>
       </div>
       <div>
         <div class="exp-role">GIS Engineer</div>
-        <div class="exp-desc">Geospatial analyst producing ArcGIS maps for Egyptian villages and cities for urban planning and governmental authorities.</div>
+        <div class="exp-desc">GIS surveys and data collection across Egyptian national land areas in ArcMap 10.1, producing maps of villages and cities for planning and governmental authorities.</div>
         <div class="exp-tags">
           <span class="exp-tag">Egyptian Village Mapping</span>
           <span class="exp-tag">ArcGIS</span>
         </div>
       </div>
+    </div>
+  </div>
+
+  <div class="section-tag reveal" style="margin-top:5rem">Community</div>
+  <h3 class="section-title reveal" style="font-size:clamp(1.8rem,3vw,2.6rem)">Volunteering &amp; <em>Workshops</em></h3>
+  <div class="exp-list">
+    <div class="exp-item reveal">
+      <div class="exp-date"><div class="exp-period">Aug 2025 – Jan 2026</div><div class="exp-company">Friedrich Ebert Stiftung (FES)</div></div>
+      <div><div class="exp-role">GIS Engineer</div><div class="exp-desc">Analysed and documented the existing tree inventory of Giza Zoo and Orman Garden — species specifications and spatial locations.</div></div>
+    </div>
+    <div class="exp-item reveal">
+      <div class="exp-date"><div class="exp-period">Jun 2019</div><div class="exp-company">Cairo Heritage School</div></div>
+      <div><div class="exp-role">Workshop Organizer</div><div class="exp-desc">Organized a heritage adaptive-reuse design workshop on the Madrasa of Al-Salihiyya in Historic Cairo's El-Gamaleya district.</div></div>
+    </div>
+    <div class="exp-item reveal">
+      <div class="exp-date"><div class="exp-period">2016 – 2018</div><div class="exp-company">Enactus &amp; TEDx Cairo University</div></div>
+      <div><div class="exp-role">Graphic &amp; Social Media Designer</div><div class="exp-desc">Designed social media content for both student organisations; named Enactus Best Member for two consecutive months.</div></div>
     </div>
   </div>
 </section>
@@ -1273,14 +1330,14 @@
     </p>
   </div>
   <div class="contact-right reveal">
-    <div class="contact-item">
+    <a class="contact-item contact-link" href="mailto:yahyagaber110@gmail.com">
       <span class="contact-label">Email</span>
-      <span class="contact-value">Yahyagaber110@gmail.com</span>
-    </div>
-    <div class="contact-item">
+      <span class="contact-value">yahyagaber110@gmail.com</span>
+    </a>
+    <a class="contact-item contact-link contact-call" href="tel:+201061822583">
       <span class="contact-label">Phone</span>
-      <span class="contact-value">010 – 6182 – 2583</span>
-    </div>
+      <span class="contact-value">+20 106 182 2583</span>
+    </a>
     <a class="contact-item contact-link" href="https://www.linkedin.com/in/y7ya5/" target="_blank" rel="noopener">
       <span class="contact-label">LinkedIn</span>
       <span class="contact-value">linkedin.com/in/y7ya5 ↗</span>
@@ -1291,9 +1348,13 @@
     </div>
     <div class="contact-item">
       <span class="contact-label">Location</span>
-      <span class="contact-value">Cairo, Egypt</span>
+      <span class="contact-value">Maadi, Cairo, Egypt</span>
     </div>
-    <a class="contact-cta" href="mailto:yahyagaber110@gmail.com">Send a message →</a>
+    <div class="contact-actions">
+      <a class="contact-cta" href="mailto:yahyagaber110@gmail.com">Send a message →</a>
+      <a class="contact-cta alt" href="./assets/Yahya_Gaber_CV.pdf" download>Download CV ↓</a>
+      <a class="contact-cta alt" href="./assets/Yahya_Gaber_Portfolio.pdf" download>Portfolio PDF ↓</a>
+    </div>
   </div>
 </div>
 
